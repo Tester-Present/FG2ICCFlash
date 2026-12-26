@@ -1,6 +1,6 @@
 <a href="https://tester.engineering"><img width="24%" height="24%" align="right" alt="RightToRepair" src="https://github.com/user-attachments/assets/b41c7c2a-f293-45aa-97d7-bebcd65e9433" /></a>
 # FG2ICCFlash
-***The only reason this repository is still public is for members of Ford Forums AU, I have put in enough work and effort for the Falcon community to last a lifetime, the disrespect, the mocking, the lying and two-faced behaviours of a small minority of the larger community are why I no longer will commit my life, time, energy effort and money to publishing and developing openly for everyone's benefit. I put this out there for everyone to use and my trust and faith in having an open community has been obliterated by gossiping children and I don't see it fitting to continue serving a community that frequently ***mocks and belittles and disrespects me both to my face and behind my back***. So the actions of few have consequences for the many. Do not contact me expecting help or free information or assistance on anything, ever. I have a small business that makes no money because of me having done the aforementioned work for free on here - if you want my assistance you can ask for my professional services and you can adequately compensate me for my insanedly qualified automotive capabilities and my software development capabilities. I have nothing more to say. See the <a href="https://github.com/jakka351/FG2ICCFlash/wiki">wiki</a> for educational material.***   
+***This repository is made available free of charge in the spirit of Right to Repair, it is based upon the hardwork of JasonACT, documented on FordForums.com.au.***   
 
 
 ## What this is
@@ -56,12 +56,10 @@ There are three modifications to this firmware from the original
 ## Brick risk  
 These Mark 2 FDIM's are extremely delicate and as such any use of this software may inexplicably brick the FDIM rendering it essentially useless. Use at your own risk, if you are
 unsure, contract the services of a suitably qualified <a href="https://barrascan.net/">Module Programmer</a> to program the module. 
-<a href="https://www.sws.co.jp/en/corporation/outline/office/detail/sws_australia_pty_ltdsws-a.html">You can thank SWSA for that.</a> **Do not contact me if you bricked your FDIM using this, I don't care. Your problem, not mine** 
+<a href="https://www.sws.co.jp/en/corporation/outline/office/detail/sws_australia_pty_ltdsws-a.html">You can thank SWSA for that.</a>
 
 ## If you broke something...  
-Professional Automotive Technical Support is available from Tester Present. Assistance is available and is priced at $150 per hour for diagnostics and fault-finding, I am a qualfied tradesman
-who has been professionally trained in these areas so my skills require compensation, any requests for free assistance, advice, tips & pointers or information will be met with the same level of the respect that the person asking
-is showing by expecting free engineering grade service. **You will be told in no uncertain terms to fuck off.**
+Professional Automotive Technical Support is available from Tester Present. Assistance is available and is priced at $150 per hour for diagnostics and fault-finding.
 
 ## FFAU  
 <a href="https://fordforums.com.au"><img width="680" height="118" alt="FFAU" src="https://github.com/user-attachments/assets/c430872d-e4a5-4986-8bb8-50aa7657f5d9" /></a>  
